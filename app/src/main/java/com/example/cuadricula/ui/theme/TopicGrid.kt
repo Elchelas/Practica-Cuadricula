@@ -44,5 +44,6 @@ fun TopicCard(topic: Topic) {
             Spacer(modifier = Modifier.height(8.dp))
             Text(text = stringResource(id = topic.titleResId))
             Text(text = "${topic.courseCount} cursos")
-                    }
-            }
+        }
+    }
+}
